@@ -4,6 +4,14 @@ Junior Developer en Barcelona con base en desarrollo multiplataforma (DAM), cent
 
 - 📫 Contacto: `risetode3@gmail.com` · [LinkedIn](https://www.linkedin.com/in/r-sebastian-td)
 
+## Proyecto destacado · NISEarth
+
+[![Demo animada de NISEarth](https://raw.githubusercontent.com/NotABoolean/NISEarth/main/docs/images/nisearth-demo.gif)](https://nisearth.notaboolean.workers.dev)
+
+¿Qué puede ver un radar espacial cuando las nubes cubren el terreno? NISEarth convierte datos públicos de NISAR y Sentinel-1 en una exploración interactiva de desastres naturales, y también muestra cuándo el radar no basta.
+
+[Explorar la aplicación](https://nisearth.notaboolean.workers.dev) · [Ver el repositorio](https://github.com/NotABoolean/NISEarth)
+
 ## Stack principal
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
