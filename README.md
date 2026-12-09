@@ -1,6 +1,7 @@
-# Hola, soy Sebastián Delgado (`NotABoolean`) 👋
+# Hola, soy NotABoolean AKA Sebastián :)
 
-Junior Developer en Barcelona con base en desarrollo multiplataforma (DAM), centrado en construir aplicaciones limpias, mantenibles y bien tipadas.
+Junior Developer @ Barcelona.
+Me considero una persona curiosa por la informacion e independiente. 
 
 - 📫 Contacto: `risetode3@gmail.com` · [LinkedIn](https://www.linkedin.com/in/r-sebastian-td)
 
@@ -18,8 +19,6 @@ Junior Developer en Barcelona con base en desarrollo multiplataforma (DAM), cent
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 ## Proyectos destacados
-- **[Globalest](https://github.com/NotABoolean/Globalest)** (`Java`) — *Añade aquí en 1 línea qué problema resuelve y cómo está estructurado.*
-- **[MatesBatxi](https://github.com/NotABoolean/MatesBatxi)** (`Python`) — *Añade aquí en 1 línea qué problema resuelve y cómo se ejecuta.*
-
+---
 ## Actualmente aprendiendo / construyendo
-- Profundizando en arquitectura limpia, pruebas y buenas prácticas de repositorio en **Java**, **Python** y **TypeScript**.
+---
