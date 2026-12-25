@@ -3,7 +3,7 @@
 Junior Developer @ Barcelona.
 Me considero una persona curiosa por la informacion e independiente. Tambien me gustan mucho los idiomas y los gatos 🐈.
 
-- 📫 Contacto: `risetode3@gmail.com` · [LinkedIn](https://www.linkedin.com/in/r-sebastian-td)
+- 🌐 Portfolio: [rsebastian-dev.notaboolean.workers.dev](https://rsebastian-dev.notaboolean.workers.dev/) · 📫 Contacto: `risetode3@gmail.com` · [LinkedIn](https://www.linkedin.com/in/r-sebastian-td)
 
 ## Proyecto destacado · NISEarth
 
