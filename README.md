@@ -15,12 +15,18 @@ Me considero una persona curiosa por la informacion e independiente. Tambien me 
 
 [Explorar la aplicación](https://nisearth.notaboolean.workers.dev) · [Ver el repositorio](https://github.com/NotABoolean/NISEarth)
 
+## Proyecto destacado · Taller de Agentes de IA
+
+[![Taller de Agentes de IA](URL_DE_TU_IMAGEN)](https://notaboolean.github.io/TallerAgentesIA/)
+
+**Construye tu agente de IA, pieza a pieza.** Un taller interactivo de 23 misiones (~11 horas) donde cada paso enciende un bloque del diagrama: primero juegas para entenderlo, luego lo programas en Python y al final lo pruebas en tu ordenador con todas las piezas funcionando juntas.
+
+[Explorar el taller](https://notaboolean.github.io/TallerAgentesIA/) · [Ver el repositorio](https://github.com/NotABoolean/TallerAgentesIA)
+
 ## Stack principal
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-## Proyectos destacados
----
 ## Actualmente aprendiendo / construyendo
 ---
