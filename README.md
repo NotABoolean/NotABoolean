@@ -9,7 +9,9 @@ Me considero una persona curiosa por la informacion e independiente. Tambien me 
 
 ## NISEarth
 
-[![Demo animada de NISEarth](https://raw.githubusercontent.com/NotABoolean/NISEarth/main/docs/images/nisearth-demo.gif)](https://nisearth.notaboolean.workers.dev)
+<a href="https://nisearth.notaboolean.workers.dev">
+  <img src="https://raw.githubusercontent.com/NotABoolean/NISEarth/main/docs/images/nisearth-demo.gif" alt="Demo animada de NISEarth" width="100%" />
+</a>
 
 ¿Qué puede ver un radar espacial cuando las nubes cubren el terreno? NISEarth convierte datos públicos de NISAR y Sentinel-1 en una exploración interactiva de desastres naturales, y también muestra cuándo el radar no basta.
 
