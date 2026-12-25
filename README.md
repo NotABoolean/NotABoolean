@@ -5,6 +5,8 @@ Me considero una persona curiosa por la informacion e independiente. Tambien me 
 
 - 🌐 Portfolio: [rsebastian-dev.notaboolean.workers.dev](https://rsebastian-dev.notaboolean.workers.dev/) · 📫 Contacto: `risetode3@gmail.com` · [LinkedIn](https://www.linkedin.com/in/r-sebastian-td)
 
+[![Portfolio de Sebastián Tovar](https://github.com/user-attachments/assets/8b57fd2e-72ec-4b59-a0f1-87927221ef1c)](https://rsebastian-dev.notaboolean.workers.dev/)
+
 ## Proyecto destacado · NISEarth
 
 [![Demo animada de NISEarth](https://raw.githubusercontent.com/NotABoolean/NISEarth/main/docs/images/nisearth-demo.gif)](https://nisearth.notaboolean.workers.dev)
