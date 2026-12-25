@@ -3,11 +3,11 @@
 Junior Developer @ Barcelona.
 Me considero una persona curiosa por la informacion e independiente. Tambien me gustan mucho los idiomas y los gatos 🐈.
 
-- 🌐 Portfolio: [rsebastian-dev.notaboolean.workers.dev](https://rsebastian-dev.notaboolean.workers.dev/) · 📫 Contacto: `risetode3@gmail.com` · [LinkedIn](https://www.linkedin.com/in/r-sebastian-td)
+- Portfolio: [rsebastian-dev.notaboolean.workers.dev](https://rsebastian-dev.notaboolean.workers.dev/) · Contacto: `risetode3@gmail.com` · [<img src="https://github.com/user-attachments/assets/397e10aa-d079-4675-9959-22b2ebbc88ca" alt="LinkedIn" height="16" /> LinkedIn](https://www.linkedin.com/in/r-sebastian-td)
 
 [![Portfolio de Sebastián Tovar](https://github.com/user-attachments/assets/8b57fd2e-72ec-4b59-a0f1-87927221ef1c)](https://rsebastian-dev.notaboolean.workers.dev/)
 
-## Proyecto destacado · NISEarth
+## NISEarth
 
 [![Demo animada de NISEarth](https://raw.githubusercontent.com/NotABoolean/NISEarth/main/docs/images/nisearth-demo.gif)](https://nisearth.notaboolean.workers.dev)
 
@@ -15,7 +15,7 @@ Me considero una persona curiosa por la informacion e independiente. Tambien me 
 
 [Explorar la aplicación](https://nisearth.notaboolean.workers.dev) · [Ver el repositorio](https://github.com/NotABoolean/NISEarth)
 
-## Proyecto destacado · Taller de Agentes de IA
+## Taller de Agentes de IA
 
 [![Taller de Agentes de IA](https://github.com/user-attachments/assets/331bdc82-3051-456d-9dde-8337792c606c)](https://notaboolean.github.io/TallerAgentesIA/)
 
@@ -29,4 +29,4 @@ Me considero una persona curiosa por la informacion e independiente. Tambien me 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 ## Actualmente aprendiendo / construyendo
----
+---º
