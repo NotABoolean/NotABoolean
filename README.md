@@ -17,7 +17,7 @@ Me considero una persona curiosa por la informacion e independiente. Tambien me 
 
 ## Proyecto destacado · Taller de Agentes de IA
 
-[![Taller de Agentes de IA](URL_DE_TU_IMAGEN)](https://notaboolean.github.io/TallerAgentesIA/)
+[![Taller de Agentes de IA](https://github.com/user-attachments/assets/331bdc82-3051-456d-9dde-8337792c606c)](https://notaboolean.github.io/TallerAgentesIA/)
 
 **Construye tu agente de IA, pieza a pieza.** Un taller interactivo de 23 misiones (~11 horas) donde cada paso enciende un bloque del diagrama: primero juegas para entenderlo, luego lo programas en Python y al final lo pruebas en tu ordenador con todas las piezas funcionando juntas.
 
