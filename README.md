@@ -1,11 +1,11 @@
 # Hola, soy NotABoolean AKA Sebastián :)
 
 Junior Developer @ Barcelona.
-Me considero una persona curiosa por la información e independiente. También me gustan mucho los idiomas y los gatos 🐈.
+Me considero una persona curiosa por la informacion e independiente. Tambien me gustan mucho los idiomas y los gatos 🐈.
 
-- Mi Portfolio :) -> [rsebastian-dev.notaboolean.workers.dev](https://rsebastian-dev.notaboolean.workers.dev/) · Contacto: `risetode3@gmail.com` · [<img src="https://github.com/user-attachments/assets/397e10aa-d079-4675-9959-22b2ebbc88ca" alt="LinkedIn" height="16" /> LinkedIn](https://www.linkedin.com/in/r-sebastian-td)
+- Portfolio: [rsebastian-dev.notaboolean.workers.dev](https://rsebastian-dev.notaboolean.workers.dev/) · Contacto: `risetode3@gmail.com` · [<img src="https://github.com/user-attachments/assets/397e10aa-d079-4675-9959-22b2ebbc88ca" alt="LinkedIn" height="16" /> LinkedIn](https://www.linkedin.com/in/r-sebastian-td)
 
-[![Demo de Globalest](https://github.com/user-attachments/assets/28e8c54a-2fae-4ad5-8fe5-1c8875eec093)](https://rsebastian-dev.notaboolean.workers.dev/)
+[![Portfolio de Sebastián Tovar](https://github.com/user-attachments/assets/28e8c54a-2fae-4ad5-8fe5-1c8875eec093)](https://rsebastian-dev.notaboolean.workers.dev/)
 
 | NISEarth | Taller de Agentes de IA |
 | :---: | :---: |
