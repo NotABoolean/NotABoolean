@@ -3,8 +3,9 @@
 Junior Developer @ Barcelona.
 Me considero una persona curiosa por la información e independiente. También me gustan mucho los idiomas y los gatos 🐈.
 
-- Mi Portfolio :) -> [rsebastian-dev.notaboolean.workers.dev](https://rsebastian-dev.notaboolean.workers.dev/) · Contacto: `risetode3@gmail.com` · [<img src="https://github.com/user-attachments/assets/397e10aa-d079-4675-9959-22b2ebbc88ca" alt="LinkedIn" height="16" /> LinkedIn](https://www.linkedin.com/in/r-sebastian-td)
-- <a href="https://rsebastian-dev.notaboolean.workers.dev/">
+- Mi Portfolio :) -> [rsebastian-dev.notaboolean.workers.dev](https://rsebastian-dev.notaboolean.workers.dev/) 
+- Contacto: `risetode3@gmail.com` · [<img src="https://github.com/user-attachments/assets/397e10aa-d079-4675-9959-22b2ebbc88ca" alt="LinkedIn" height="16" /> LinkedIn](https://www.linkedin.com/in/r-sebastian-td)
+<a href="https://rsebastian-dev.notaboolean.workers.dev/">
   <img src="https://github.com/user-attachments/assets/8b57fd2e-72ec-4b59-a0f1-87927221ef1c" alt="Portfolio de Sebastián Tovar" width="100%" />
 </a>
 
